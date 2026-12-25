@@ -5,6 +5,7 @@ frente: divulgacao
 produto: "Chaveiro mochila personalizado"
 canal: "WhatsApp"
 status: criado
+destaque: true
 preco: 19.90
 criado: 2026-12-25
 atualizado: 2026-12-25

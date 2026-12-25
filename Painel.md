@@ -14,6 +14,14 @@ tags:
 > Visão geral do cofre, montada automaticamente a partir das propriedades das notas.
 > Requer o plugin **Dataview** ativo. Nada aqui é digitado na mão: mudou a ficha, o painel acompanha.
 
+## ⭐ Destaque — foco agora
+
+```dataview
+TABLE tipo, status, preco
+WHERE destaque = true
+SORT file.name ASC
+```
+
 ## Ideias por estágio
 
 ### 🛒 Vendendo

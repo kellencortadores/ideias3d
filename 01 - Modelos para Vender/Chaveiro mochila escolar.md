@@ -4,6 +4,7 @@ tipo: ideia
 frente: ideias
 tema: escolar
 estagio: vendendo
+destaque: true
 retomar:
 lembrete_muse: nao
 origem: "teste local de material escolar personalizado em São José dos Campos, ideia de 2026-12-16"
