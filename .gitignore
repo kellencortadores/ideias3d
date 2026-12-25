@@ -1,0 +1,21 @@
+# Repositorio publico de marketing: so HTML informativo e indice.
+# Producao, bastidor e dados nunca entram.
+*.stl
+*.STL
+*.svg
+*.sldprt
+*.sldasm
+*.3mf
+*.gcode
+*.obj
+*.step
+*.stp
+*.f3d
+*.blend
+*.glb
+*.gltf
+_estagio.txt
+*.mp4
+*.mov
+__pycache__/
+*.pyc

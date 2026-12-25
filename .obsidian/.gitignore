@@ -1,0 +1,22 @@
+# Cofre Obsidian (privado): so .md e imagem de referencia entram no Git.
+# Producao nunca entra, mesmo se cair aqui por engano.
+*.stl
+*.STL
+*.svg
+*.sldprt
+*.sldasm
+*.3mf
+*.gcode
+*.obj
+*.step
+*.stp
+*.f3d
+*.blend
+*.glb
+*.gltf
+_estagio.txt
+__pycache__/
+*.pyc
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
