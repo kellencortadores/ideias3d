@@ -10,9 +10,9 @@ origem: "teste local de material escolar personalizado em São José dos Campos,
 categoria: "chaveiro de mochila com nome da criança"
 preco: 19.90
 modelos: "azul e rosa"
-formulario: "https://kellencortadores.github.io/ideias3d/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html"
+formulario: "https://kellencortadores.github.io/catalogo/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html"
 criado: 2026-12-24
-atualizado: 2026-12-24
+atualizado: 2026-12-25
 tags:
   - ideia
   - escolar
@@ -32,9 +32,9 @@ tags:
 
 ## Formulário de pedidos
 
-[Pedido Chaveiro Mochila](https://kellencortadores.github.io/ideias3d/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html)
+[Pedido Chaveiro Mochila](https://kellencortadores.github.io/catalogo/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html)
 
-Link completo: https://kellencortadores.github.io/ideias3d/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html
+Link completo: https://kellencortadores.github.io/catalogo/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html
 
 ## Estágio
 
@@ -53,6 +53,7 @@ Funil: 💡 Ideia → 🔍 Validando → 🛠️ Produto → 🛒 Vendendo
 - **2026-12-16** — ideia do teste escolar local.
 - **2026-12-23** — produto lançado: preço definido, formulário criado, vídeo aprovado.
 - **2026-12-24** — formulário no ar no endereço novo; estoque de filamento conferido, só rosa claro.
+- **2026-12-25** — ideias3d virou repositório privado do cofre; formulário migrado para o repositório catalogo.
 
 ## Anotações
 

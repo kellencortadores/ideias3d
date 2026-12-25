@@ -1,5 +1,5 @@
-# Repositorio publico de marketing: so HTML informativo e indice.
-# Producao, bastidor e dados nunca entram.
+# Cofre Obsidian (privado): so .md e imagem de referencia entram no Git.
+# Producao nunca entra, mesmo se cair aqui por engano.
 *.stl
 *.STL
 *.svg
@@ -15,7 +15,8 @@
 *.glb
 *.gltf
 _estagio.txt
-*.mp4
-*.mov
 __pycache__/
 *.pyc
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/

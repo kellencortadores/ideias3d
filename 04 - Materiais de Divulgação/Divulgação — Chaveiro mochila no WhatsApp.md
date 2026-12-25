@@ -21,7 +21,7 @@ Peça de divulgação criada para o chaveiro mochila personalizado, com vídeo c
 
 ## Texto pronto para copiar
 
-Oi, meninas! 🎒 Chaveiro mochila personalizado com nome e turma da criança, nos modelos azul e rosa, por R$ 19,90. Quem quiser, preenche aqui: https://kellencortadores.github.io/ideias3d/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html — depois eu chamo no WhatsApp pra confirmar. 💙
+Oi, meninas! 🎒 Chaveiro mochila personalizado com nome e turma da criança, nos modelos azul e rosa, por R$ 19,90. Quem quiser, preenche aqui: https://kellencortadores.github.io/catalogo/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html — depois eu chamo no WhatsApp pra confirmar. 💙
 
 ## Dados da peça
 
@@ -32,7 +32,7 @@ Oi, meninas! 🎒 Chaveiro mochila personalizado com nome e turma da criança, n
 | Preço | R$ 19,90 |
 | Canal | WhatsApp |
 | Vídeo | Curto, 32 segundos, modelo azul com nome/turma de exemplo |
-| Formulário de pedido | https://kellencortadores.github.io/ideias3d/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html |
+| Formulário de pedido | https://kellencortadores.github.io/catalogo/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html |
 
 ## Acompanhar
 
