@@ -14,6 +14,27 @@ tags:
 > Visão geral do cofre, montada automaticamente a partir das propriedades das notas.
 > Requer o plugin **Dataview** ativo. Nada aqui é digitado na mão: mudou a ficha, o painel acompanha.
 
+## Dois mundos — não misturar
+
+Este cofre guarda dois mundos que não se misturam:
+
+- **Cortadores** (`mundo: cortadores`) — o negócio desde 2020, bem
+  engajado: catálogo, mural temas-para-biscoitos e perfis para
+  garimpar de cortadores. É a referência quando a cliente pergunta
+  "você tem tal coisa?".
+- **Ideias novas de impressão 3D** (`mundo: ideias-3d-novas`) — o que
+  está começando do zero, gatinhando: pastas 01–03 de modelos.
+
+Ficha nova nasce dizendo a qual mundo pertence.
+
+### Mundo cortadores
+
+```dataview
+TABLE tipo, frente, atualizado
+WHERE mundo = "cortadores"
+SORT file.name ASC
+```
+
 ## ⭐ Destaque — foco agora
 
 ```dataview

@@ -2,6 +2,7 @@
 titulo: "Modele 3DPrint — perfil para garimpar"
 tipo: perfil-garimpo
 frente: mercado
+mundo: cortadores
 estagio: garimpar
 perfil: "@modele3dprint"
 origem: "https://www.instagram.com/modele3dprint"
@@ -15,6 +16,10 @@ tags:
 ---
 
 # Modele 3DPrint — perfil para garimpar
+
+> **Mundo: cortadores.** Perfil de referência do negócio de cortadores
+> (desde 2020, bem engajado), não das ideias novas de impressão 3D
+> fora de cortadores, que estão começando do zero. Não misturar.
 
 Perfil de cortadores que o Leandro guardou em 11/02/2024 no grupo
 Informações Gerais e apontou em 25/12/2026 como "perfil legal" para
