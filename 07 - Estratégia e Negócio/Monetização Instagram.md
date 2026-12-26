@@ -21,6 +21,10 @@ seguidores no print de 25/12/2026.
 - [ ] Verificar elegibilidade e programas disponíveis no Brasil
 - [ ] Anotar requisitos
 
+## Links
+
+- Perfil: https://www.instagram.com/kellencortadorespersonalizados/
+
 ## Relacionadas
 
 - [[Fontes de renda paralelas — mapa]]

@@ -21,6 +21,10 @@ existem como formato.
 - [ ] Verificar canal, inscritos e requisitos do programa de parcerias
 - [ ] Anotar requisitos
 
+## Links
+
+- YouTube Studio: https://studio.youtube.com/
+
 ## Relacionadas
 
 - [[Fontes de renda paralelas — mapa]]

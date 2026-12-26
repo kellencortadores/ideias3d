@@ -12,8 +12,8 @@ tags:
 
 # Consultoria e curso 3D — ideia paralela
 
-Referência guardada: bigsellers3d.sale (link de anúncio, guardado
-em 28/06/2026 no grupo Informações Gerais). Ele foi ver e
+Referência guardada: https://bigsellers3d.sale/ (link de anúncio,
+guardado em 28/06/2026 no grupo Informações Gerais). Ele foi ver e
 identificou: consultoria para vender curso de impressão 3D.
 
 Leitura dele (25/12/2026): cogitou a possibilidade porque tem

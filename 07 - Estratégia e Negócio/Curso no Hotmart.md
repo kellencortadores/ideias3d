@@ -23,6 +23,10 @@ em cortadores e impressão 3D é o ativo.
 - [ ] Ele mandar o que já tem de informação sobre Hotmart
 - [ ] Definir tema possível do curso
 
+## Links
+
+- Hotmart: https://hotmart.com/pt-br
+
 ## Relacionadas
 
 - [[Fontes de renda paralelas — mapa]]
