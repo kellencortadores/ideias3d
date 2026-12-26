@@ -23,7 +23,9 @@ Modelo original meu, primeira linha de STL religioso atemporal. Retomado em 26/1
 
 ## Referência
 
-Modelo original meu. Referência de demanda: post da Brunarts 3D (marca-página de Nossa Senhora Aparecida) — referência a conferir, sem link na ficha original.
+Modelo original meu. Referência de demanda: post da Brunarts 3D do marca-página de Nossa Senhora Aparecida, analisado em 23/12/2026 (451 de 458 comentários lidos, 8 pedidos de STL recusados).
+
+- https://www.instagram.com/p/DaBBlvax5EE/
 
 ## Produção nas minhas máquinas
 
