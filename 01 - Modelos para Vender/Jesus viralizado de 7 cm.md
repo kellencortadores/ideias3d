@@ -14,6 +14,11 @@ tags:
   - prioridade/alta
   - producao/cores-separadas
   - montagem
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Jesus viralizado de 7 cm"
+formatos: []
+arquivo_pronto: false
+atualizado: 2026-12-26
+arquivos:
 ---
 
 # Jesus viralizado de 7 cm

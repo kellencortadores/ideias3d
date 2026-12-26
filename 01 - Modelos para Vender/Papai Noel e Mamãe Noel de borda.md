@@ -13,6 +13,11 @@ tags:
   - estagio/ideia
   - prioridade/media
   - producao/precisa-ams
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Papai Noel e Mamãe Noel de borda"
+formatos: []
+arquivo_pronto: false
+atualizado: 2026-12-26
+arquivos:
 ---
 
 # Papai Noel e Mamãe Noel de borda

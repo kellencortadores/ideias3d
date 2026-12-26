@@ -13,6 +13,11 @@ tags:
   - estagio/ideia
   - prioridade/alta
   - producao/uma-cor
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Sagrada Família porta-velas"
+formatos: []
+arquivo_pronto: false
+atualizado: 2026-12-26
+arquivos:
 ---
 
 # Sagrada Família porta-velas

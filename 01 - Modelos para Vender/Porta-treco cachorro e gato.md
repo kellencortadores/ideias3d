@@ -10,12 +10,16 @@ origem: "inspirado no Porta Treco Barrigudinho da PJ 3D Studio (@pj3dstudiors)"
 categoria: "porta-treco / organizador de mesa"
 pagina_biblioteca: "https://kellencortadores.github.io/ideias3d/biblioteca/organizadores/porta-treco-cachorro-e-gato.html"
 criado: 2026-12-24
-atualizado: 2026-12-24
+atualizado: 2026-12-26
 tags:
   - ideia
   - organizadores
   - stl
   - privado
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Porta-treco cachorro e gato"
+arquivos:
+formatos: []
+arquivo_pronto: false
 ---
 
 # Porta-treco cachorro e gato

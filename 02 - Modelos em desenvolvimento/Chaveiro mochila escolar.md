@@ -13,11 +13,16 @@ preco: 19.90
 modelos: "azul e rosa"
 formulario: "https://kellencortadores.github.io/catalogo/Escolar/Chaveiro%20Mochila/pedido-chaveiro-mochila.html"
 criado: 2026-12-24
-atualizado: 2026-12-25
+atualizado: 2026-12-26
 tags:
   - ideia
   - escolar
   - privado
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Chaveiro mochila escolar"
+formatos: [svg]
+arquivo_pronto: true
+arquivos:
+  - "Chaveiro mochila escolar.svg"
 ---
 
 # Chaveiro mochila escolar

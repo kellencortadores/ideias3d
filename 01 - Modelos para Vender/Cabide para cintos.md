@@ -13,6 +13,10 @@ tags:
   - ideia
   - utilidade
   - producao/uma-cor
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Cabide para cintos"
+arquivos:
+formatos: []
+arquivo_pronto: false
 ---
 
 # Cabide para cintos

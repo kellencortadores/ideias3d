@@ -15,6 +15,11 @@ tags:
   - producao/cores-separadas
   - montagem
   - personalizado
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Chaveiros escolares — Lápida 3D"
+formatos: []
+arquivo_pronto: false
+atualizado: 2026-12-26
+arquivos:
 ---
 
 # Chaveiros escolares — Lápida 3D

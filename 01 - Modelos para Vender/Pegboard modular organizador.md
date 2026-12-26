@@ -14,6 +14,11 @@ tags:
   - prioridade/media
   - producao/uma-cor
   - montagem
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Pegboard modular organizador"
+formatos: []
+arquivo_pronto: false
+atualizado: 2026-12-26
+arquivos:
 ---
 
 # Pegboard modular organizador

@@ -14,6 +14,11 @@ tags:
   - prioridade/media
   - producao/precisa-ams
   - montagem
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Caixinha Papai Noel"
+formatos: []
+arquivo_pronto: false
+atualizado: 2026-12-26
+arquivos:
 ---
 
 # Caixinha Papai Noel

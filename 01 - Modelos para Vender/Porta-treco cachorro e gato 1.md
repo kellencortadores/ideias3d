@@ -14,6 +14,11 @@ tags:
   - prioridade/media
   - producao/cores-separadas
   - montagem
+pasta_producao: "C:/Users/Acer/Desktop/1 - Kellen Cortadores/1 - Produção Geral/Porta-treco cachorro e gato"
+formatos: []
+arquivo_pronto: false
+atualizado: 2026-12-26
+arquivos:
 ---
 
 # Porta-treco cachorro e gato
