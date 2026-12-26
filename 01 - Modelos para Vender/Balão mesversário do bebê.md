@@ -17,7 +17,7 @@ tags:
   - producao/cores-separadas
   - prioridade/media
 ---
-
+![[Pasted image 20261226151944.png]]
 # Balão mesversário do bebê
 
 Balão-base para acompanhar os 12 mesversários até 1 ano: troca-se número do mês e enfeites a cada foto, e depois vira decoração afetiva do quartinho. Personalizável com nome, tema e cores; demanda o ano inteiro e presente de chá de bebê/nascimento. Reel de 8 de dezembro de 2026: 86 curtidas, 23 comentários.
