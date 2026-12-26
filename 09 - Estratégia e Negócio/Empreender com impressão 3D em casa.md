@@ -4,10 +4,9 @@ tema: negocio
 estagio: referencia
 prioridade: media
 producao: nao-se-aplica
-cores: "conferir"
+cores: conferir
 viavel_hoje: sim
-pagina_publica: "https://kellencortadores.github.io/ideias3d/biblioteca/negocio/empreender-com-impressao-3d-em-casa.html"
-origem: "Hoje em Dia — @hojeemdia (reportagem)"
+origem: Hoje em Dia — @hojeemdia (reportagem)
 tags:
   - tema/negocio
   - estagio/referencia
@@ -15,11 +14,6 @@ tags:
 ---
 
 # Empreender com impressão 3D em casa
-
-**Fonte:** https://kellencortadores.github.io/ideias3d/biblioteca/negocio/empreender-com-impressao-3d-em-casa.html
-**Origem/crédito:** Hoje em Dia — @hojeemdia (reportagem)
-
-> Ficha privada de bastidor, convertida da página pública do ideias3d. Estágio e prioridade ficam só no cofre.
 
 ## 🎬 O que a reportagem mostra
 
